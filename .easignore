@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+dist/
+web-build/
+IstanbulunKayipSaatleri/
+IstanbulunKayipSaatleri.xcodeproj/
+IstanbulunKayipSaatleriTests/
+project.yml
+scripts/
+*.log
