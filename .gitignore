@@ -12,3 +12,6 @@ android/
 *.mobileprovision
 .DS_Store
 *.log
+
+.ios-signing/
+credentials.json

@@ -8,3 +8,6 @@ IstanbulunKayipSaatleriTests/
 project.yml
 scripts/
 *.log
+
+.ios-signing/
+credentials.json
