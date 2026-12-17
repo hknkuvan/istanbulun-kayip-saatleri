@@ -17,7 +17,6 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.hakankuvan.istanbulunkayipsaatleri",
-      "buildNumber": "1",
       "infoPlist": {
         "CFBundleDevelopmentRegion": "tr",
         "CFBundleDisplayName": "Kayıp Saatler",
